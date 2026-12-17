@@ -1,0 +1,80 @@
+html {
+  height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+body {
+  background-color: #f8f1e9;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: #65534b;
+}
+
+.container {
+  background-color: #fffaf5;
+  width: 350px;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px #d9cfc5;
+}
+
+.icon {
+  font-size: 40px;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 5px;
+  color: #a77c78;
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: normal;
+}
+
+.intro {
+  line-height: 1.8;
+  margin: 25px 0;
+}
+
+.quote-box {
+  background-color: #f6e8e5;
+  padding: 25px 15px;
+  border-radius: 15px;
+  margin: 20px 0;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#quote {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+button {
+  background-color: #b88983;
+  color: white;
+  border: none;
+  padding: 13px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #946c67;
+}
+
+.footer {
+  font-size: 12px;
+  margin-top: 30px;
+  color: #a99a91;
+}
